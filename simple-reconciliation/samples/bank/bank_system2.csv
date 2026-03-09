@@ -1,0 +1,6 @@
+TransactionID,TransactionNarrative,Amount,WalletReference
+TXN001,Payment,100.00,WALLET123
+TXN002,Transfer,55.00,WALLET456
+TXN003,Deposit,25.00,WALLET789
+TXN006,Refund,30.00,WALLET999
+TXN005,Payment,75.50,WALLET654

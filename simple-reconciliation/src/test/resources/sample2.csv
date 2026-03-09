@@ -1,0 +1,4 @@
+TransactionID,TransactionNarrative,Amount,WalletReference
+TXN001,Payment to Merchant,100.00,WALLET123
+TXN002,Transfer from Account,55.00,WALLET456
+TXN004,Online Purchase,75.00,WALLET999

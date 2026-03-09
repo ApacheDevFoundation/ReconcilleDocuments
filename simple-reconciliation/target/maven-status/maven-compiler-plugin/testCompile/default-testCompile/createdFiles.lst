@@ -1,0 +1,5 @@
+com\mario\sample\reconciliation\controller\ReconciliationControllerTest.class
+com\mario\sample\reconciliation\service\CSVParserServiceTest.class
+com\mario\sample\reconciliation\service\PDFParserServiceTest.class
+com\mario\sample\reconciliation\service\ReconciliationServiceTest.class
+com\mario\sample\reconciliation\SimpleReconciliationApplicationIntegrationTest.class

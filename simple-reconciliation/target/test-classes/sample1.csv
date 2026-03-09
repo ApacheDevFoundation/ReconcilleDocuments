@@ -1,0 +1,4 @@
+TransactionID,TransactionNarrative,Amount,WalletReference
+TXN001,Payment to Merchant,100.00,WALLET123
+TXN002,Transfer from Account,50.00,WALLET456
+TXN003,ATM Withdrawal,200.00,WALLET789
